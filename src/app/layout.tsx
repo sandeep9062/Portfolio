@@ -100,6 +100,24 @@ export default function RootLayout({ children }: { children: ReactNode }) {
       className={`h-full antialiased ${display.variable} ${body.variable} ${mono.variable}`}
     >
       <body className="min-h-full flex flex-col font-sans bg-background text-foreground">
+        <script
+          id="theme-init"
+          dangerouslySetInnerHTML={{
+            __html: `
+              (function() {
+                var stored = localStorage.getItem('theme');
+                var html = document.documentElement;
+                if (stored === 'light') {
+                  html.classList.remove('dark');
+                  html.classList.add('light');
+                } else {
+                  html.classList.remove('light');
+                  html.classList.add('dark');
+                }
+              })();
+            `,
+          }}
+        />
         <SmoothScrollProvider />
         <a href="#main-content" className="skip-link">
           Skip to main content

@@ -3,6 +3,7 @@
 import { useState, useEffect } from "react";
 
 import { navLinks } from "@/constants";
+import ToggleButton from "@/components/ToggleButton";
 
 const NavBar = () => {
   const [scrolled, setScrolled] = useState(false);
@@ -36,6 +37,8 @@ const NavBar = () => {
             ))}
           </ul>
         </nav>
+
+        <ToggleButton />
 
         <a href="#contact" className="contact-btn group" aria-label="Contact Sandeep Saini">
           <div className="inner">
