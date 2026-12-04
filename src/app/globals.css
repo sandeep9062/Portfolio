@@ -12,6 +12,16 @@
   --accent: #5eead4;
   --accent-foreground: #07241f;
 
+  --color-3d-curtain: #d90429;
+  --color-3d-table: #582f0e;
+  --color-3d-radiator: #fff;
+  --color-3d-comp: #fff;
+  --color-3d-pillow: #8338ec;
+  --color-3d-chair: #000;
+  --color-3d-light-primary: #5eead4;
+  --color-3d-light-secondary: #fff;
+  --color-3d-ambient: #1a1a40;
+
   --gradient: radial-gradient(
     circle,
     var(--accent) 0%,
@@ -29,6 +39,16 @@
   --muted: #64748b;
   --accent: #5eead4;
   --accent-foreground: #07241f;
+
+  --color-3d-curtain: #d90429;
+  --color-3d-table: #582f0e;
+  --color-3d-radiator: #64748b;
+  --color-3d-comp: #64748b;
+  --color-3d-pillow: #8338ec;
+  --color-3d-chair: #475569;
+  --color-3d-light-primary: #5eead4;
+  --color-3d-light-secondary: #1a1a2e;
+  --color-3d-ambient: #4a4a4a;
 
   --gradient: radial-gradient(
     circle,

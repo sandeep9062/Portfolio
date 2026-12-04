@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect, useState } from "react";
 import { OrbitControls } from "@react-three/drei";
 import { Canvas } from "@react-three/fiber";
 import { useMediaQuery } from "react-responsive";
@@ -9,13 +10,42 @@ import { Room } from "./Room";
 import HeroLights from "./HeroLights";
 import Particles from "./Particles";
 
+function getThemeColor(varName: string, fallback: string): string {
+  if (typeof window === "undefined") return fallback;
+  return (
+    getComputedStyle(document.documentElement)
+      .getPropertyValue(varName)
+      .trim() || fallback
+  );
+}
+
 const HeroExperience = () => {
   const isMobile = useMediaQuery({ query: "(max-width: 768px)" });
   const isTablet = useMediaQuery({ query: "(max-width: 1024px)" });
 
+  const [ambientColor, setAmbientColor] = useState(
+    getThemeColor("--color-3d-ambient", "#1a1a40")
+  );
+
+  useEffect(() => {
+    const updateThemeColors = () => {
+      setAmbientColor(getThemeColor("--color-3d-ambient", "#1a1a40"));
+    };
+
+    updateThemeColors();
+
+    const observer = new MutationObserver(updateThemeColors);
+    observer.observe(document.documentElement, {
+      attributes: true,
+      attributeFilter: ["class"],
+    });
+
+    return () => observer.disconnect();
+  }, []);
+
   return (
     <Canvas camera={{ position: [0, 0, 15], fov: 45 }}>
-      <ambientLight intensity={0.2} color="#1a1a40" />
+      <ambientLight intensity={0.2} color={ambientColor} />
       <OrbitControls
         enablePan={false}
         enableZoom={!isTablet}

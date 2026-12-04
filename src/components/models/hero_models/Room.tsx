@@ -1,11 +1,20 @@
 "use client";
 
-import { useRef } from "react";
+import { useEffect, useRef } from "react";
 import { useGLTF, useTexture } from "@react-three/drei";
 import { EffectComposer, SelectiveBloom } from "@react-three/postprocessing";
 import { BlendFunction } from "postprocessing";
 import * as THREE from "three";
 import type { ThreeElements } from "@react-three/fiber";
+
+function getThemeColor(varName: string, fallback: string): string {
+  if (typeof window === "undefined") return fallback;
+  return (
+    getComputedStyle(document.documentElement)
+      .getPropertyValue(varName)
+      .trim() || fallback
+  );
+}
 
 export function Room(props: ThreeElements["group"]) {
   const { nodes: rawNodes, materials } = useGLTF("/models/optimized-room.glb");
@@ -14,33 +23,61 @@ export function Room(props: ThreeElements["group"]) {
   const screensRef = useRef<THREE.Mesh | null>(null);
   const matcapTexture = useTexture("/images/textures/3d-room-matcap-texture.png");
 
-  const curtainMaterial = new THREE.MeshPhongMaterial({
-    color: "#d90429",
-  });
+  const curtainMatRef = useRef(
+    new THREE.MeshPhongMaterial({ color: "#d90429" })
+  );
+  const tableMatRef = useRef(
+    new THREE.MeshPhongMaterial({ color: "#582f0e" })
+  );
+  const radiatorMatRef = useRef(
+    new THREE.MeshPhongMaterial({ color: "#fff" })
+  );
+  const compMatRef = useRef(
+    new THREE.MeshStandardMaterial({ color: "#fff" })
+  );
+  const pillowMatRef = useRef(
+    new THREE.MeshPhongMaterial({ color: "#8338ec" })
+  );
+  const chairMatRef = useRef(
+    new THREE.MeshPhongMaterial({ color: "#000" })
+  );
 
   const bodyMaterial = new THREE.MeshPhongMaterial({
     map: matcapTexture,
   });
 
-  const tableMaterial = new THREE.MeshPhongMaterial({
-    color: "#582f0e",
-  });
+  useEffect(() => {
+    const updateThemeColors = () => {
+      curtainMatRef.current.color.set(
+        getThemeColor("--color-3d-curtain", "#d90429")
+      );
+      tableMatRef.current.color.set(
+        getThemeColor("--color-3d-table", "#582f0e")
+      );
+      radiatorMatRef.current.color.set(
+        getThemeColor("--color-3d-radiator", "#fff")
+      );
+      compMatRef.current.color.set(
+        getThemeColor("--color-3d-comp", "#fff")
+      );
+      pillowMatRef.current.color.set(
+        getThemeColor("--color-3d-pillow", "#8338ec")
+      );
+      chairMatRef.current.color.set(
+        getThemeColor("--color-3d-chair", "#000")
+      );
+    };
 
-  const radiatorMaterial = new THREE.MeshPhongMaterial({
-    color: "#fff",
-  });
+    updateThemeColors();
 
-  const compMaterial = new THREE.MeshStandardMaterial({
-    color: "#fff",
-  });
+    const observer = new MutationObserver(updateThemeColors);
+    observer.observe(document.documentElement, {
+      attributes: true,
+      attributeFilter: ["class"],
+    });
 
-  const pillowMaterial = new THREE.MeshPhongMaterial({
-    color: "#8338ec",
-  });
-
-  const chairMaterial = new THREE.MeshPhongMaterial({
-    color: "#000",
-  });
+    return () => observer.disconnect();
+  }, []);
 
   return (
     <group {...props} dispose={null}>
@@ -55,15 +92,15 @@ export function Room(props: ThreeElements["group"]) {
       </EffectComposer>
       <mesh
         geometry={nodes._________6_blinn1_0.geometry}
-        material={curtainMaterial}
+        material={curtainMatRef.current}
       />
       <mesh geometry={nodes.body1_blinn1_0.geometry} material={bodyMaterial} />
-      <mesh geometry={nodes.cabin_blinn1_0.geometry} material={tableMaterial} />
+      <mesh geometry={nodes.cabin_blinn1_0.geometry} material={tableMatRef.current} />
       <mesh
         geometry={nodes.chair_body_blinn1_0.geometry}
-        material={chairMaterial}
+        material={chairMatRef.current}
       />
-      <mesh geometry={nodes.comp_blinn1_0.geometry} material={compMaterial} />
+      <mesh geometry={nodes.comp_blinn1_0.geometry} material={compMatRef.current} />
       <mesh
         ref={screensRef}
         geometry={nodes.emis_lambert1_0.geometry}
@@ -107,7 +144,7 @@ export function Room(props: ThreeElements["group"]) {
       />
       <mesh
         geometry={nodes.pillows_blinn1_0.geometry}
-        material={pillowMaterial}
+        material={pillowMatRef.current}
       />
       <mesh
         geometry={nodes.polySurface53_blinn1_0.geometry}
@@ -115,7 +152,7 @@ export function Room(props: ThreeElements["group"]) {
       />
       <mesh
         geometry={nodes.radiator_blinn1_0.geometry}
-        material={radiatorMaterial}
+        material={radiatorMatRef.current}
       />
       <mesh
         geometry={nodes.radiator_blinn1_0001.geometry}
@@ -137,7 +174,7 @@ export function Room(props: ThreeElements["group"]) {
         geometry={nodes.stylus_blinn1_0.geometry}
         material={materials.blinn1}
       />
-      <mesh geometry={nodes.table_blinn1_0.geometry} material={tableMaterial} />
+      <mesh geometry={nodes.table_blinn1_0.geometry} material={tableMatRef.current} />
       <mesh
         geometry={nodes.tablet_blinn1_0.geometry}
         material={materials.blinn1}
