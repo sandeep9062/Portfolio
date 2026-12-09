@@ -1,44 +1,29 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useState } from "react";
 
-function getThemeColor(varName: string, fallback: string): string {
-  if (typeof window === "undefined") return fallback;
-  return (
-    getComputedStyle(document.documentElement)
-      .getPropertyValue(varName)
-      .trim() || fallback
-  );
-}
+const LIGHT_COLORS = {
+  dark: {
+    primary: "#5eead4",
+    secondary: "#fff",
+  },
+  light: {
+    primary: "#5eead4",
+    secondary: "#1a1a2e",
+  },
+};
 
-const HeroLights = () => {
+type HeroLightsProps = {
+  theme: "dark" | "light";
+};
+
+const HeroLights = ({ theme }: HeroLightsProps) => {
   const [primaryColor, setPrimaryColor] = useState(
-    getThemeColor("--color-3d-light-primary", "#5eead4")
+    LIGHT_COLORS[theme].primary
   );
   const [secondaryColor, setSecondaryColor] = useState(
-    getThemeColor("--color-3d-light-secondary", "#fff")
+    LIGHT_COLORS[theme].secondary
   );
-
-  useEffect(() => {
-    const updateThemeColors = () => {
-      setPrimaryColor(
-        getThemeColor("--color-3d-light-primary", "#5eead4")
-      );
-      setSecondaryColor(
-        getThemeColor("--color-3d-light-secondary", "#fff")
-      );
-    };
-
-    updateThemeColors();
-
-    const observer = new MutationObserver(updateThemeColors);
-    observer.observe(document.documentElement, {
-      attributes: true,
-      attributeFilter: ["class"],
-    });
-
-    return () => observer.disconnect();
-  }, []);
 
   return (
     <>

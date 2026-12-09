@@ -6,45 +6,31 @@ import { Canvas } from "@react-three/fiber";
 import { useMediaQuery } from "react-responsive";
 import { Suspense } from "react";
 
+import { useTheme } from "@/components/ThemeContext";
 import { Room } from "./Room";
 import HeroLights from "./HeroLights";
 import Particles from "./Particles";
 
-function getThemeColor(varName: string, fallback: string): string {
-  if (typeof window === "undefined") return fallback;
-  return (
-    getComputedStyle(document.documentElement)
-      .getPropertyValue(varName)
-      .trim() || fallback
-  );
-}
+const AMBIENT_COLORS = {
+  dark: "#1a1a40",
+  light: "#4a4a4a",
+};
 
 const HeroExperience = () => {
+  const { theme } = useTheme();
   const isMobile = useMediaQuery({ query: "(max-width: 768px)" });
   const isTablet = useMediaQuery({ query: "(max-width: 1024px)" });
 
   const [ambientColor, setAmbientColor] = useState(
-    getThemeColor("--color-3d-ambient", "#1a1a40")
+    AMBIENT_COLORS[theme]
   );
 
   useEffect(() => {
-    const updateThemeColors = () => {
-      setAmbientColor(getThemeColor("--color-3d-ambient", "#1a1a40"));
-    };
-
-    updateThemeColors();
-
-    const observer = new MutationObserver(updateThemeColors);
-    observer.observe(document.documentElement, {
-      attributes: true,
-      attributeFilter: ["class"],
-    });
-
-    return () => observer.disconnect();
-  }, []);
+    setAmbientColor(AMBIENT_COLORS[theme]);
+  }, [theme]);
 
   return (
-    <Canvas camera={{ position: [0, 0, 15], fov: 45 }}>
+    <Canvas key={theme} camera={{ position: [0, 0, 15], fov: 45 }}>
       <ambientLight intensity={0.2} color={ambientColor} />
       <OrbitControls
         enablePan={false}
@@ -56,14 +42,14 @@ const HeroExperience = () => {
       />
 
       <Suspense fallback={null}>
-        <HeroLights />
+        <HeroLights theme={theme} />
         <Particles count={100} />
         <group
           scale={isMobile ? 0.7 : 1}
           position={[0, -3.5, 0]}
           rotation={[0, -Math.PI / 4, 0]}
         >
-          <Room />
+          <Room theme={theme} />
         </group>
       </Suspense>
     </Canvas>

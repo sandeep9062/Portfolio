@@ -1,3 +1,5 @@
+"use client";
+
 import Testimonials from "@/sections/Testimonials";
 import Footer from "@/sections/Footer";
 import Contact from "@/sections/Contact";
@@ -10,10 +12,11 @@ import FeatureCards from "@/sections/FeatureCards";
 import Navbar from "@/components/NavBar";
 import WhatsAppWidget from "@/components/WhatsAppWidget";
 import { Toaster } from "react-hot-toast";
+import { ThemeProvider } from "@/components/ThemeContext";
 
 export default function Home() {
   return (
-    <>
+    <ThemeProvider>
       <Navbar />
       <main id="main-content">
         <Hero />
@@ -28,6 +31,6 @@ export default function Home() {
       <Footer />
       <WhatsAppWidget />
       <Toaster position="bottom-center" />
-    </>
+    </ThemeProvider>
   );
 }
