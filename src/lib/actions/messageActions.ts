@@ -113,6 +113,7 @@ export async function createMessage(formData: FormData) {
       email: emailValue,
       message: messageValue,
       contactno: contactnoValue,
+      viewed: false,
     });
 
     await newMessage.save();
@@ -144,6 +145,29 @@ export async function createMessage(formData: FormData) {
   }
 }
 
+export async function getUnseenMessageCount() {
+  try {
+    await connectDB();
+
+    // Count messages that have not been marked as viewed.
+    // `$ne: true` matches both `false` and documents where `viewed` is missing
+    // (existing records created before this field was added).
+    const count = await Message.countDocuments({ viewed: { $ne: true } });
+
+    return { success: true, count };
+  } catch (error) {
+    console.error("Error counting unseen messages:", error);
+    return {
+      success: false,
+      count: 0,
+      error:
+        error instanceof Error && error.message
+          ? error.message
+          : "Failed to count unseen messages",
+    };
+  }
+}
+
 export async function getMessages() {
   try {
     // Verify admin authentication
@@ -156,6 +180,10 @@ export async function getMessages() {
 
     const messages = await Message.find().sort({ createdAt: -1 }).lean();
 
+    // Mark all messages as viewed now that the admin has opened the inbox,
+    // so the unseen counter on the bell resets to zero.
+    await Message.updateMany({ viewed: { $ne: true } }, { viewed: true });
+
     return {
       success: true,
       data: messages.map((msg) => ({
@@ -164,6 +192,7 @@ export async function getMessages() {
         email: msg.email,
         message: msg.message,
         contactno: msg.contactno,
+        viewed: msg.viewed === true,
         createdAt: msg.createdAt,
         updatedAt: msg.updatedAt,
       })),

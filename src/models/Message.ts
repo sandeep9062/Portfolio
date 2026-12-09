@@ -6,6 +6,7 @@ export interface IMessage {
   email?: string;
   message: string;
   contactno: string;
+  viewed?: boolean;
   createdAt?: Date;
   updatedAt?: Date;
 }
@@ -16,6 +17,7 @@ const messageSchema = new mongoose.Schema<IMessage>(
     email: { type: String },
     message: { type: String, required: true },
     contactno: { type: String, required: true },
+    viewed: { type: Boolean, default: false },
   },
   { timestamps: true },
 );

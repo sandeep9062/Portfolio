@@ -13,6 +13,7 @@ type MessageRow = {
   email?: string | null;
   message: string;
   contactno: string;
+  viewed?: boolean;
   createdAt?: Date | string;
   updatedAt?: Date | string;
 };
@@ -71,6 +72,7 @@ export default async function MessagesPage() {
             <tr>
               <th className="px-4 py-3">#</th>
               <th className="px-4 py-3">Name</th>
+              <th className="px-4 py-3 text-center">Status</th>
               <th className="px-4 py-3">Contact No</th>
               <th className="px-4 py-3">Email</th>
               <th className="px-4 py-3">Message</th>
@@ -81,7 +83,7 @@ export default async function MessagesPage() {
           <tbody className="divide-y divide-gray-100 bg-white">
             {messages.length === 0 ? (
               <tr>
-                <td colSpan={7} className="px-4 py-8 text-center text-gray-500">
+                <td colSpan={8} className="px-4 py-8 text-center text-gray-500">
                   No messages found.
                 </td>
               </tr>
@@ -91,6 +93,18 @@ export default async function MessagesPage() {
                   <td className="px-4 py-3 text-gray-500">{i + 1}</td>
                   <td className="whitespace-nowrap px-4 py-3 font-medium text-gray-900">
                     {m.name}
+                  </td>
+                  <td className="whitespace-nowrap px-4 py-3 text-center">
+                    <span
+                      className={`inline-flex h-2 w-2 items-center justify-center rounded-full ${
+                        m.viewed === true
+                          ? "bg-green-500"
+                          : "bg-red-500"
+                      }`}
+                      title={m.viewed === true ? "Viewed" : "New / Unseen"}
+                      aria-label={m.viewed === true ? "Viewed" : "New / Unseen"}
+                    />
+                    {m.viewed === true ? "Viewed" : "New"}
                   </td>
                   <td className="whitespace-nowrap px-4 py-3">
                     <a
