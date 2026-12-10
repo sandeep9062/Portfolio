@@ -31,26 +31,6 @@ const PROJECTS: Project[] = [
     tags: ["Next.js", "Express", "Tailwind CSS"],
     featured: true,
   },
-  {
-    title: "Asset Flow AI",
-    subtitle:
-      "Provide audio video images from copyright free sources for given video script  ",
-    description:
-      "A platform that provides audio, video, and images from copyright-free sources based on a given video script.",
-    image: "/images/projects/project-asset-flow-ai.png",
-    url: "https://assetflow-web.vercel.app/",
-    domain: "assetflow-web.vercel.app/",
-    tags: [
-      "Next.js",
-      "AWS S3",
-      "AWS lambda",
-      "AWS Microservices",
-      "AWS SQS",
-      "AWS SNS",
-      "Tailwind CSS",
-    ],
-    featured: true,
-  },
 
   {
     title: "InkofMemories",
@@ -98,7 +78,26 @@ const PROJECTS: Project[] = [
     tags: ["Next.js", "React", "Tailwind CSS", "Nodejs", "Express"],
     featured: true,
   },
-
+  {
+    title: "Asset Flow AI",
+    subtitle:
+      "Provide audio video images from copyright free sources for given video script  ",
+    description:
+      "A platform that provides audio, video, and images from copyright-free sources based on a given video script.",
+    image: "/images/projects/project-asset-flow-ai.png",
+    url: "https://assetflow-web.vercel.app/",
+    domain: "assetflow-web.vercel.app/",
+    tags: [
+      "Next.js",
+      "AWS S3",
+      "AWS lambda",
+      "AWS Microservices",
+      "AWS SQS",
+      "AWS SNS",
+      "Tailwind CSS",
+    ],
+    featured: true,
+  },
   {
     title: "Social MatchMate Flutter App",
     subtitle:
