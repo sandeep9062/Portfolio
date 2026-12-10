@@ -67,6 +67,17 @@ const PROJECTS: Project[] = [
     tags: ["Next.js", "React"],
     featured: true,
   },
+  {
+    title: "Date Fun web app",
+    subtitle: "A web app for planning fun dates and activities",
+    description:
+      "A web application that helps users plan fun dates and activities, providing suggestions and ideas for memorable experiences.",
+    image: "/images/projects/project-date-fun-web-app.png",
+    url: "#",
+    domain: "https://date-crax.vercel.app/",
+    tags: ["Next.js", "React", "Tailwind CSS", "Nodejs", "Express"],
+    featured: true,
+  },
 
   {
     title: "Social MatchMate Flutter App",
