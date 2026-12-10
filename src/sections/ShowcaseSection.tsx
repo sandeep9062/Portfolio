@@ -31,6 +31,26 @@ const PROJECTS: Project[] = [
     tags: ["Next.js", "Express", "Tailwind CSS"],
     featured: true,
   },
+  {
+    title: "Asset Flow AI",
+    subtitle:
+      "Provide audio video images from copyright free sources for given video script  ",
+    description:
+      "A platform that provides audio, video, and images from copyright-free sources based on a given video script.",
+    image: "/images/projects/project-asset-flow-ai.png",
+    url: "https://assetflow-web.vercel.app/",
+    domain: "assetflow-web.vercel.app/",
+    tags: [
+      "Next.js",
+      "AWS S3",
+      "AWS lambda",
+      "AWS Microservices",
+      "AWS SQS",
+      "AWS SNS",
+      "Tailwind CSS",
+    ],
+    featured: true,
+  },
 
   {
     title: "InkofMemories",
@@ -50,7 +70,7 @@ const PROJECTS: Project[] = [
     description:
       "A platform for students and professionals to get help with their assignments. It connects users with experts in various fields for academic assistance.",
     image: "/images/projects/project-likhai-assignment-help.png",
-    url: "#",
+    url: "https://puhub.vercel.app/",
     domain: "https://puhub.vercel.app/",
     tags: ["Next.js", "React", "Tailwind CSS", "Nodejs", "Express"],
     featured: true,
@@ -73,7 +93,7 @@ const PROJECTS: Project[] = [
     description:
       "A web application that helps users plan fun dates and activities, providing suggestions and ideas for memorable experiences.",
     image: "/images/projects/project-date-fun-web-app.png",
-    url: "#",
+    url: "https://date-crax.vercel.app/",
     domain: "https://date-crax.vercel.app/",
     tags: ["Next.js", "React", "Tailwind CSS", "Nodejs", "Express"],
     featured: true,
@@ -92,17 +112,25 @@ const PROJECTS: Project[] = [
     featured: true,
   },
 
-  // {
-  //   title: "Dental Tourism Clinics India",
-  //   subtitle: "dental tourism and clinic platform with multivendor marketplace ",
-  //   description:
-  //     "A platform for dental tourism and clinics, allowing users to find and book dental services in India.",
-  //   image: "/images/projects/project-dental-tourism-india.png",
-  //   url: "https://dentaltourismclinicsindia.com/",
-  //   domain: "dentaltourismclinicsindia.com",
-  //   tags: ["Next.js", "Express","Nodejs", "Tailwind CSS", "MongoDB" ,"Cloudinary"],
-  //   featured: true,
-  // },
+  {
+    title: "Dental Tourism Clinics India",
+    subtitle:
+      "dental tourism and clinic platform with multivendor marketplace ",
+    description:
+      "A platform for dental tourism and clinics, allowing users to find and book dental services in India.",
+    image: "/images/projects/project-dental-tourism-india.png",
+    url: "https://dentaltourismclinicsindia.com/",
+    domain: "dentaltourismclinicsindia.com",
+    tags: [
+      "Next.js",
+      "Express",
+      "Nodejs",
+      "Tailwind CSS",
+      "MongoDB",
+      "Cloudinary",
+    ],
+    featured: true,
+  },
 
   {
     title: "VermiGrows",
