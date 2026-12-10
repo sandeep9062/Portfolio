@@ -54,7 +54,6 @@ export interface Testimonial {
   name: string;
   mentions: string;
   review: string;
-  imgPath: string;
 }
 
 interface SocialImg {
@@ -273,42 +272,36 @@ const testimonials: Testimonial[] = [
     mentions: "@priyankasharma01",
     review:
       "I can't say enough good things about Sandeep Saini. He was able to take our complex project requirements and turn them into a seamless, functional website. His problem-solving abilities are outstanding.",
-    imgPath: "/images/testimonial-priyanka-sharma.png",
   },
   {
     name: "Medul",
     mentions: "@medul_himachal",
     review:
       "Working with Sandeep Saini was a fantastic experience. He transformed our outdated website into a modern, user-friendly platform. His attention to detail and commitment to quality are unmatched. Highly recommend him for any web dev projects.",
-    imgPath: "/images/testimonial-medul.png",
   },
   {
     name: "Vikram Singh",
     mentions: "@vikram_singh_87",
     review:
       "Collaborating with Sandeep Saini was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. Sandeep Saini's enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand, Sandeep Saini is the ideal partner.",
-    imgPath: "/images/testimonial-vikram-singh.png",
   },
   {
     name: "Gurjinder Singh",
     mentions: "@guri__91_t",
     review:
       "Sandeep Saini was a pleasure to work with. He turned our outdated website into a fresh, intuitive platform that's both modern and easy to navigate. Fantastic work overall.",
-    imgPath: "/images/testimonial-gurjinder-singh.png",
   },
   {
     name: "Charanjeet Kaur",
     mentions: "@charan_saini_23",
     review:
       "Sandeep Saini's expertise in web development is truly impressive. He delivered a robust and scalable solution for our e-commerce site, and our online sales have significantly increased since the launch. He's a true professional!",
-    imgPath: "/images/testimonial-charanjeet-kaur.png",
   },
   {
     name: "Ankita Rana",
     mentions: "@ankita._rana",
     review:
       "Sandeep Saini was a pleasure to work with. He understood our requirements perfectly and delivered a website that exceeded our expectations. His skills in both frontend and backend dev are top-notch.",
-    imgPath: "/images/testimonial-ankita-rana.png",
   },
 ];
 
