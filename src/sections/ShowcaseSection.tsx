@@ -40,14 +40,27 @@ const PROJECTS: Project[] = [
     image: "/images/projects/project-inkofmemories.png",
     url: "https://inkofmemories.com/",
     domain: "inkofmemories.com",
-    tags: ["Next.js", "Express","Nodejs", "Tailwind CSS"],
+    tags: ["Next.js", "Express", "Nodejs", "Tailwind CSS"],
+    featured: true,
+  },
+
+  {
+    title: "Likhai Assignment Help Platform",
+    subtitle: "Assignment help platform for students and professionals",
+    description:
+      "A platform for students and professionals to get help with their assignments. It connects users with experts in various fields for academic assistance.",
+    image: "/images/projects/project-likhai-assignment-help.png",
+    url: "#",
+    domain: "https://puhub.vercel.app/",
+    tags: ["Next.js", "React", "Tailwind CSS", "Nodejs", "Express"],
     featured: true,
   },
 
   {
     title: "Post Mark",
     subtitle: "AI-powered social media post generator",
-    description: "Generate engaging social media posts with AI assistance.Send posts on whatsapp, email, or download them for later use.",
+    description:
+      "Generate engaging social media posts with AI assistance.Send posts on whatsapp, email, or download them for later use.",
     image: "/images/projects/project-postmark-ai.png",
     url: "#",
     domain: "postmark.com",
@@ -55,23 +68,18 @@ const PROJECTS: Project[] = [
     featured: true,
   },
 
-
- {
+  {
     title: "Social MatchMate Flutter App",
-    subtitle: "a matchmaker platform for people having similar schedule and interests",
-    description: " A mobile application built with Flutter that connects users based on shared schedules and interests, facilitating meaningful connections.",
+    subtitle:
+      "a matchmaker platform for people having similar schedule and interests",
+    description:
+      " A mobile application built with Flutter that connects users based on shared schedules and interests, facilitating meaningful connections.",
     image: "/images/projects/project-social-matchmate-app.png",
     url: " https://play.google.com/store/apps/details?id=com.socialmatchmate.app",
     domain: "play.google.com/store/apps/details?id=com.socialmatchmate.app",
-    tags: [ "Flutter", "Firebase", "Dart","Nodejs", "Express"],
+    tags: ["Flutter", "Firebase", "Dart", "Nodejs", "Express"],
     featured: true,
   },
-
-
-
-
-
-
 
   // {
   //   title: "Dental Tourism Clinics India",
@@ -85,15 +93,11 @@ const PROJECTS: Project[] = [
   //   featured: true,
   // },
 
-
-
-
-
-
   {
     title: "VermiGrows",
     subtitle: "AI-powered e-commerce store",
-    description: "ML-assisted shopping experience for a sustainable goods store.",
+    description:
+      "ML-assisted shopping experience for a sustainable goods store.",
     image: "/images/projects/project-vermigrows.png",
     url: "https://vermigrows-client.vercel.app/",
     domain: "vermigrows-client.vercel.app",
@@ -130,14 +134,13 @@ const PROJECTS: Project[] = [
   {
     title: "Anime Arena",
     subtitle: "Anime game platform",
-    description: "A platform for anime enthusiasts to play games and engage with the community.",
+    description:
+      "A platform for anime enthusiasts to play games and engage with the community.",
     image: "/images/projects/project-anime-arena.png",
     url: "https://anime-dun-eight.vercel.app/",
     domain: "anime-dun-eight.vercel.app",
     tags: ["Next.js", "Tailwind CSS"],
   },
-
-
 ];
 
 const AppShowcase = () => {
@@ -157,7 +160,7 @@ const AppShowcase = () => {
       gsap.fromTo(
         sectionRef.current,
         { opacity: 0 },
-        { opacity: 1, duration: 1.2, ease: "power2.out" }
+        { opacity: 1, duration: 1.2, ease: "power2.out" },
       );
 
       cardRefs.current.forEach((card, index) => {
@@ -176,7 +179,7 @@ const AppShowcase = () => {
               trigger: card,
               start: "top bottom-=80",
             },
-          }
+          },
         );
       });
     });
