@@ -26,7 +26,7 @@ const PROJECTS: Project[] = [
     description:
       "A fast, user-friendly experience for browsing and posting property listings.",
     image: "/images/projects/project-propertybulbul.png",
-    url: "https://propertybulbul.com/",
+    url: "https://propertybulbul.vercel.app/",
     domain: "propertybulbul.com",
     tags: ["Next.js", "Express", "Tailwind CSS"],
     featured: true,
