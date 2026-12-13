@@ -50,6 +50,25 @@ const PROJECTS: Project[] = [
     ],
     featured: true,
   },
+
+  {
+    title: "Green Card Cases",
+    subtitle: "Immigration case management platform",
+    description:
+      "A platform for managing immigration cases and help law firms. It provides tools for tracking case progress, managing documents, and communicating with clients.",
+    image: "/images/projects/project-green-card-cases.png",
+    url: "https://lawfirm-mu-two.vercel.app/",
+    domain: "lawfirm-mu-two.vercel.app",
+    tags: [
+      "Next.js",
+      "Tailwind CSS",
+      "Nodejs",
+      "Express",
+      "PostgreSQL",
+      "AWS S3",
+    ],
+  },
+
   {
     title: "InkofMemories",
     subtitle: "printing and gifting platform, multivendor marketplace",
@@ -84,16 +103,6 @@ const PROJECTS: Project[] = [
     domain: "postmark.com",
     tags: ["Next.js", "React"],
     featured: true,
-  },
-  {
-    title: "Green Card Cases",
-    subtitle: "Immigration case management platform",
-    description:
-      "A platform for managing immigration cases and help law firms. It provides tools for tracking case progress, managing documents, and communicating with clients.",
-    image: "/images/projects/project-green-card-cases.png",
-    url: "https://lawfirm-mu-two.vercel.app/",
-    domain: "lawfirm-mu-two.vercel.app",
-    tags: ["Next.js", "Tailwind CSS"],
   },
 
   {
