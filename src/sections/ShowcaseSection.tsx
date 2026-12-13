@@ -110,6 +110,25 @@ const PROJECTS: Project[] = [
   },
 
   {
+    title: "LetzWheelz",
+    subtitle:
+      "A platform for buying and selling used cars, allowing users to list their vehicles and connect with potential buyers.",
+    description:
+      "A platform for buying and selling used cars, allowing users to list their vehicles and connect with potential buyers.",
+    image: "/images/projects/project-letzwheelz.png",
+    url: "https://letzwheelz.vercel.app/",
+    domain: "letzwheelz.vercel.app",
+    tags: [
+      "Next.js",
+      "Express",
+      "Nodejs",
+      "Tailwind CSS",
+      "MongoDB",
+      "Cloudinary",
+    ],
+    featured: true,
+  },
+  {
     title: "Likhai Assignment Help Platform",
     subtitle: "Assignment help platform for students and professionals",
     description:
