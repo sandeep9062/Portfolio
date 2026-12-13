@@ -31,7 +31,25 @@ const PROJECTS: Project[] = [
     tags: ["Next.js", "Express", "Tailwind CSS"],
     featured: true,
   },
-
+  {
+    title: "Dental Tourism Clinics India",
+    subtitle:
+      "dental tourism and clinic platform with multivendor marketplace ",
+    description:
+      "A platform for dental tourism and clinics, allowing users to find and book dental services in India.",
+    image: "/images/projects/project-dental-tourism-india.png",
+    url: "https://dentaltourismclinicsindia.com/",
+    domain: "dentaltourismclinicsindia.com",
+    tags: [
+      "Next.js",
+      "Express",
+      "Nodejs",
+      "Tailwind CSS",
+      "MongoDB",
+      "Cloudinary",
+    ],
+    featured: true,
+  },
   {
     title: "InkofMemories",
     subtitle: "printing and gifting platform, multivendor marketplace",
@@ -108,26 +126,6 @@ const PROJECTS: Project[] = [
     url: " https://play.google.com/store/apps/details?id=com.socialmatchmate.app",
     domain: "play.google.com/store/apps/details?id=com.socialmatchmate.app",
     tags: ["Flutter", "Firebase", "Dart", "Nodejs", "Express"],
-    featured: true,
-  },
-
-  {
-    title: "Dental Tourism Clinics India",
-    subtitle:
-      "dental tourism and clinic platform with multivendor marketplace ",
-    description:
-      "A platform for dental tourism and clinics, allowing users to find and book dental services in India.",
-    image: "/images/projects/project-dental-tourism-india.png",
-    url: "https://dentaltourismclinicsindia.com/",
-    domain: "dentaltourismclinicsindia.com",
-    tags: [
-      "Next.js",
-      "Express",
-      "Nodejs",
-      "Tailwind CSS",
-      "MongoDB",
-      "Cloudinary",
-    ],
     featured: true,
   },
 
