@@ -59,13 +59,19 @@ const PROJECTS: Project[] = [
     image: "/images/projects/project-green-card-cases.png",
     url: "https://lawfirm-mu-two.vercel.app/",
     domain: "lawfirm-mu-two.vercel.app",
+
     tags: [
       "Next.js",
+      "React",
+      "TypeScript",
       "Tailwind CSS",
-      "Nodejs",
-      "Express",
-      "PostgreSQL",
-      "AWS S3",
+      "Node.js",
+      "Fastify",
+      "Python",
+      "FastAPI",
+      "Zod",
+      "TanStack Query",
+      "Docker",
     ],
   },
 
