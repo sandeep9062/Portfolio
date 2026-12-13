@@ -45,18 +45,6 @@ const PROJECTS: Project[] = [
   },
 
   {
-    title: "Drawing Sketch Board",
-    subtitle: "A drawing and sketching web application. ",
-    description:
-      "A web application that allows users to draw and sketch using various tools and features, providing a creative platform for artists and hobbyists.",
-    image: "/images/projects/project-drawing-sketch-board.png",
-    url: "https://drawing-project-opal.vercel.app",
-    domain: "drawing-project-opal.vercel.app",
-    tags: ["Next.js", "React", "Tailwind CSS", "Nodejs", "Express"],
-    featured: true,
-  },
-
-  {
     title: "Likhai Assignment Help Platform",
     subtitle: "Assignment help platform for students and professionals",
     description:
@@ -80,16 +68,16 @@ const PROJECTS: Project[] = [
     featured: true,
   },
   {
-    title: "Date Fun web app",
-    subtitle: "A web app for planning fun dates and activities",
+    title: "Green Card Cases",
+    subtitle: "Immigration case management platform",
     description:
-      "A web application that helps users plan fun dates and activities, providing suggestions and ideas for memorable experiences.",
-    image: "/images/projects/project-date-fun-web-app.png",
-    url: "https://date-crax.vercel.app/",
-    domain: "https://date-crax.vercel.app/",
-    tags: ["Next.js", "React", "Tailwind CSS", "Nodejs", "Express"],
-    featured: true,
+      "A platform for managing immigration cases and help law firms. It provides tools for tracking case progress, managing documents, and communicating with clients.",
+    image: "/images/projects/project-green-card-cases.png",
+    url: "https://lawfirm-mu-two.vercel.app/",
+    domain: "lawfirm-mu-two.vercel.app",
+    tags: ["Next.js", "Tailwind CSS"],
   },
+
   {
     title: "Asset Flow AI",
     subtitle:
@@ -193,14 +181,27 @@ const PROJECTS: Project[] = [
   },
 
   {
-    title: "Green Card Cases",
-    subtitle: "Immigration case management platform",
+    title: "Date Fun web app",
+    subtitle: "A web app for planning fun dates and activities",
     description:
-      "A platform for managing immigration cases and help law firms. It provides tools for tracking case progress, managing documents, and communicating with clients.",
-    image: "/images/projects/project-green-card-cases.png",
-    url: "https://lawfirm-mu-two.vercel.app/",
-    domain: "lawfirm-mu-two.vercel.app",
-    tags: ["Next.js", "Tailwind CSS"],
+      "A web application that helps users plan fun dates and activities, providing suggestions and ideas for memorable experiences.",
+    image: "/images/projects/project-date-fun-web-app.png",
+    url: "https://date-crax.vercel.app/",
+    domain: "https://date-crax.vercel.app/",
+    tags: ["Next.js", "React", "Tailwind CSS", "Nodejs", "Express"],
+    featured: true,
+  },
+
+  {
+    title: "Drawing Sketch Board",
+    subtitle: "A drawing and sketching web application. ",
+    description:
+      "A web application that allows users to draw and sketch using various tools and features, providing a creative platform for artists and hobbyists.",
+    image: "/images/projects/project-drawing-sketch-board.png",
+    url: "https://drawing-project-opal.vercel.app",
+    domain: "drawing-project-opal.vercel.app",
+    tags: ["Next.js", "React", "Tailwind CSS", "Nodejs", "Express"],
+    featured: true,
   },
 ];
 
