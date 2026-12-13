@@ -32,6 +32,28 @@ const PROJECTS: Project[] = [
     featured: true,
   },
   {
+    title: "Fanlite",
+    subtitle:
+      "A platform where Creators can sell their digital content and fans can buy it.",
+    description:
+      "A platform for creators to sell their digital content and for fans to purchase it, providing a marketplace for exclusive content.",
+    image: "/images/projects/project-fanlite.png",
+    url: "https://fanlite.vercel.app/",
+    domain: "fanlite.vercel.app",
+
+    tags: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Node.js",
+      "Razorpay",
+      "Socket.io",
+      "Zod",
+      "Docker",
+    ],
+  },
+  {
     title: "Dental Tourism Clinics India",
     subtitle:
       "dental tourism and clinic platform with multivendor marketplace ",
@@ -50,30 +72,7 @@ const PROJECTS: Project[] = [
     ],
     featured: true,
   },
-  {
-    title: "Fanlite",
-    subtitle:
-      "A platform where Creators can sell their digital content and fans can buy it.",
-    description:
-      "A platform for creators to sell their digital content and for fans to purchase it, providing a marketplace for exclusive content.",
-    image: "/images/projects/project-fanlite.png",
-    url: "https://fanlite.vercel.app/",
-    domain: "fanlite.vercel.app",
 
-    tags: [
-      "Next.js",
-      "React",
-      "TypeScript",
-      "Tailwind CSS",
-      "Node.js",
-      "Razorpay",
-      "Socket.io",
-
-      "Zod",
-
-      "Docker",
-    ],
-  },
   {
     title: "Green Card Cases",
     subtitle: "Immigration case management platform",
