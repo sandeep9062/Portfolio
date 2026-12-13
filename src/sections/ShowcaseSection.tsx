@@ -112,9 +112,9 @@ const PROJECTS: Project[] = [
   {
     title: "LetzWheelz",
     subtitle:
-      "A platform for buying and selling used cars, allowing users to list their vehicles and connect with potential buyers.",
+      "A platform for renting cars, allowing users to list their vehicles and connect with potential buyers.",
     description:
-      "A platform for buying and selling used cars, allowing users to list their vehicles and connect with potential buyers.",
+      "A platform for renting cars, allowing users to list their vehicles and connect with potential buyers. It provides a convenient way for car owners to earn income and for renters to find suitable vehicles.",
     image: "/images/projects/project-letzwheelz.png",
     url: "https://letzwheelz.vercel.app/",
     domain: "letzwheelz.vercel.app",
