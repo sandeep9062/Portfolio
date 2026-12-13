@@ -45,6 +45,18 @@ const PROJECTS: Project[] = [
   },
 
   {
+    title: "Drawing Sketch Board",
+    subtitle: "A drawing and sketching web application. ",
+    description:
+      "A web application that allows users to draw and sketch using various tools and features, providing a creative platform for artists and hobbyists.",
+    image: "/images/projects/project-drawing-sketch-board.png",
+    url: "https://drawing-project-opal.vercel.app",
+    domain: "drawing-project-opal.vercel.app",
+    tags: ["Next.js", "React", "Tailwind CSS", "Nodejs", "Express"],
+    featured: true,
+  },
+
+  {
     title: "Likhai Assignment Help Platform",
     subtitle: "Assignment help platform for students and professionals",
     description:
