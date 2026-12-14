@@ -158,12 +158,12 @@ const PROJECTS: Project[] = [
   },
 
   {
-    title: "Post Mark",
+    title: "Post Marker AI",
     subtitle: "AI-powered social media post generator",
     description:
       "Generate engaging social media posts with AI assistance.Send posts on whatsapp, email, or download them for later use.",
     image: "/images/projects/project-postmark-ai.png",
-    url: "#",
+    url: "https://post-maker-ai.vercel.app/",
     domain: "postmark.com",
     tags: ["Next.js", "React", "Zod"],
     featured: true,
