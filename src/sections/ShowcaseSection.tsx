@@ -243,7 +243,17 @@ const PROJECTS: Project[] = [
     domain: "anime-dun-eight.vercel.app",
     tags: ["Next.js", "Tailwind CSS"],
   },
-
+  {
+    title: "Wolf Grapes Cocktail",
+    subtitle:
+      "A threejs based web application for creating and sharing cocktails",
+    description:
+      "A web application that allows users to create and share cocktails using a 3D interface built with Three.js.",
+    image: "/images/projects/project-cocktail.png",
+    url: "https://wolf-grapes.vercel.app/",
+    domain: "wolf-grapes.vercel.app",
+    tags: ["Vite", "Reactjs", "Three.js"],
+  },
   {
     title: "Date Fun web app",
     subtitle: "A web app for planning fun dates and activities",
