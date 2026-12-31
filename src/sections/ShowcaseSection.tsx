@@ -150,6 +150,16 @@ const PROJECTS: Project[] = [
   },
 
   {
+    title: "Pharma Audit",
+    subtitle: "Pharma inspection readiness platform",
+    description:
+      "A demo platform designed to help small pharma manufacturers organise SOPs, training records and problem logs, and spot gaps before an inspection.",
+    image: "/images/projects/project-pharma-audit.png",
+    url: "https://your-pharma-audit-url.vercel.app/",
+    domain: "your-pharma-audit-url.vercel.app",
+    tags: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
+  },
+  {
     title: "PAWS & WHISKERS",
     subtitle: "Pet Supplies & E-commerce",
     description:
