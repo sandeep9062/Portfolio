@@ -155,8 +155,8 @@ const PROJECTS: Project[] = [
     description:
       "A demo platform designed to help small pharma manufacturers organise SOPs, training records and problem logs, and spot gaps before an inspection.",
     image: "/images/projects/project-pharma-audit.png",
-    url: "https://your-pharma-audit-url.vercel.app/",
-    domain: "your-pharma-audit-url.vercel.app",
+    url: "https://pharmaaudit.vercel.app/",
+    domain: "pharmaaudit.vercel.app",
     tags: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
   },
   {
