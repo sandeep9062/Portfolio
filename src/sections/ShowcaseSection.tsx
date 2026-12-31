@@ -126,6 +126,67 @@ const PROJECTS: Project[] = [
   },
 
   {
+    title: "Green Card Cases",
+    subtitle: "Immigration case management platform",
+    description:
+      "A platform for managing immigration cases and help law firms. It provides tools for tracking case progress, managing documents, and communicating with clients.",
+    image: "/images/projects/project-green-card-cases.png",
+    url: "https://lawfirm-mu-two.vercel.app/",
+    domain: "lawfirm-mu-two.vercel.app",
+
+    tags: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Node.js",
+      "Fastify",
+      "Python",
+      "FastAPI",
+      "Zod",
+      "TanStack Query",
+      "Docker",
+    ],
+  },
+
+  {
+    title: "PAWS & WHISKERS",
+    subtitle: "Pet Supplies & E-commerce",
+    description:
+      "A modern pet supplies e-commerce platform for dogs and cats. Customers can explore and shop for pet food, treats, toys, grooming products, beds, and accessories. The platform also offers online appointment booking for pet grooming, veterinary check-ups, and vaccinations.",
+    image: "/images/projects/project-paws-whiskers.png",
+    url: "https://pawswhiskers.vercel.app/",
+    domain: "pawswhiskers.vercel.app",
+
+    tags: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "E-commerce",
+      "Responsive Design",
+    ],
+  },
+  {
+    title: "DAFFODIL BAKERY",
+    subtitle: "Bakery & Online Ordering",
+    description:
+      "A modern bakery e-commerce platform where customers can explore and order freshly baked cakes, cupcakes, breads, pastries, cookies, and donuts. It features product categories, best-selling items, daily fresh-bake listings, custom cake design requests, and online ordering for convenient bakery shopping.",
+    image: "/images/projects/project-daffodil-bakery.png",
+    url: "https://daffodilbakery.vercel.app/",
+    domain: "daffodilbakery.vercel.app",
+
+    tags: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "E-commerce",
+      "Responsive Design",
+    ],
+  },
+
+  {
     title: "LetzWheelz",
     subtitle:
       "A platform for renting cars, allowing users to list their vehicles and connect with potential buyers.",
