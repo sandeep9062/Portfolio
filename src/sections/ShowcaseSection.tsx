@@ -82,30 +82,6 @@ const PROJECTS: Project[] = [
   },
 
   {
-    title: "Green Card Cases",
-    subtitle: "Immigration case management platform",
-    description:
-      "A platform for managing immigration cases and help law firms. It provides tools for tracking case progress, managing documents, and communicating with clients.",
-    image: "/images/projects/project-green-card-cases.png",
-    url: "https://lawfirm-mu-two.vercel.app/",
-    domain: "lawfirm-mu-two.vercel.app",
-
-    tags: [
-      "Next.js",
-      "React",
-      "TypeScript",
-      "Tailwind CSS",
-      "Node.js",
-      "Fastify",
-      "Python",
-      "FastAPI",
-      "Zod",
-      "TanStack Query",
-      "Docker",
-    ],
-  },
-
-  {
     title: "InkofMemories",
     subtitle: "printing and gifting platform, multivendor marketplace",
     description:
